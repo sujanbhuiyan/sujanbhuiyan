@@ -1,4 +1,4 @@
-**I build AI-native companies that turn services into software — from Dhaka, in the open.**
+**I build AI-native companies that turn services into software, in the open.**
 
 I run [**Gigaverse**](https://gigaverse.global), a venture studio, and its portfolio of AI-native companies. The thesis behind all of it: an enormous amount of what gets sold as a *service* is really a system with people wedged into the gaps — and closing those gaps with agents is a larger opportunity than the software line ever was. One small senior team, high leverage, a great many agents.
 
