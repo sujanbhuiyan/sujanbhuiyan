@@ -23,4 +23,4 @@ I run [**Gigaverse**](https://gigaverse.global), a venture studio, and its portf
 
 ### Elsewhere
 
-[Website](https://sujanbhuiyan.com) · [X](https://x.com/TheSujanBhuiyan) · [LinkedIn](https://linkedin.com/in/sujanbhuiyan) · [YouTube](https://youtube.com/@sujanbhuiyan) · hello@sujanbhuiyan.com
+[Website](https://sujanbhuiyan.com) · [X](https://x.com/TheSujanBhuiyan) · [LinkedIn](https://linkedin.com/in/sujanbhuiyan) · [YouTube](https://youtube.com/@sujanbhuiyan) · [Claude](https://claude.ai/u/sujanbhuiyan) · hello@sujanbhuiyan.com
